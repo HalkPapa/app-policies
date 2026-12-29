@@ -2,7 +2,7 @@
 
 血圧計の表示を撮って記録できる、健康記録アプリです。気分や体調も一緒に残し、カレンダーとグラフで振り返れます。
 
-iPhone と Android で使えます。日本語と英語に対応しています。無料で、広告はありません。
+iPhone と Android で使えます。日本語と英語に対応しています。無料で使えます。下部に広告が出ます。有料の「気血調和プラス」に加入すると、広告がなくなります。
 
 ## 記録する
 
@@ -48,7 +48,7 @@ iPhone と Android で使えます。日本語と英語に対応しています�
 
 A health record app: take a photo of your blood pressure monitor to log it. Keep your mood and condition with each record, and look back with a calendar and charts.
 
-Available for iPhone and Android, in Japanese and English. Free, with no ads.
+Available for iPhone and Android, in Japanese and English. Free to use, with a banner ad. A Kiketsu Plus subscription removes the ads.
 
 ## Record
 

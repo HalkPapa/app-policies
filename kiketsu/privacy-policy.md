@@ -1,6 +1,7 @@
 # 「気血調和」プライバシーポリシー
 
 制定日: 2026年12月27日
+改定日: 2026年12月30日
 
 sesame TeamChimera Kochikun(以下「開発者」)は、健康記録アプリ「気血調和」(英語名 Kiketsu。以下「本アプリ」)における利用者の情報の取り扱いについて、次のとおり定めます。
 
@@ -9,8 +10,8 @@ sesame TeamChimera Kochikun(以下「開発者」)は、健康記録アプリ「
 **開発者は、本アプリを通じて、利用者の情報を収集しません。**
 
 - 本アプリ独自のアカウント登録はありません。
-- 広告配信、利用状況の解析、クラッシュ収集などの外部サービスを組み込んでいません。
-- 開発者が運営するサーバーはありません。通信は、5 の Google ドライブのバックアップにだけ使います。
+- 開発者が運営するサーバーはありません。
+- 広告と購入には、次の Google、Apple のサービスを使います(8、9)。開発者による利用状況の解析やクラッシュ収集は行いません。
 
 ## 2. 端末内に保存する情報
 
@@ -47,11 +48,25 @@ sesame TeamChimera Kochikun(以下「開発者」)は、健康記録アプリ「
 
 「記録と設定のバックアップ」→「すべてのデータを削除」、または本アプリの削除で、アプリ内の記録は消えます。Google ドライブのバックアップ(「ドライブのバックアップを削除」で消せます)、保存したファイル、ヘルス系アプリに書き出した値は残ります。
 
-## 8. 本ポリシーの変更
+## 8. 広告(バージョン 1.1.0 以降)
+
+本アプリは、Google の広告配信サービス(Google AdMob)を使って広告を表示します。表示するのは、利用者を追跡しない広告(非パーソナライズ広告)です。
+
+- 広告の配信、表示回数の集計、不正の防止、不具合の調査のために、IP アドレス(おおよその地域の推定に使われます)、端末の識別子(広告IDは使いません)、端末と OS の情報、広告の表示や操作の記録、動作状況と不具合の情報が Google に送られます。
+- **血圧、体重などの記録と、ヘルスケア・Health Connect から読み込んだ値は、広告のためには一切使わず、送りません。**
+- Google によるデータの使い方は「[Google のサービスを使用するサイトやアプリから収集した情報の Google による使用](https://policies.google.com/technologies/partner-sites?hl=ja)」をご覧ください。
+- 同意が必要な地域では、最初に同意の画面を表示します。選択は「設定」→「広告のプライバシー設定」で変えられます。
+- 有料の「気血調和プラス」に加入すると、広告は表示されず、広告のための送信も行いません。
+
+## 9. 購入(気血調和プラス、バージョン 1.1.0 以降)
+
+支払いは Apple または Google が行います。開発者は、氏名、住所、カード番号を受け取りません。加入しているかどうかは、アプリがストアに問い合わせて確かめ、端末の中に保存します。解約は、各ストアの定期購入の管理画面で行います。
+
+## 10. 本ポリシーの変更
 
 情報の取り扱いが変わる場合は、本ポリシーを改定し、このページに掲載します。
 
-## 9. お問い合わせ
+## 11. お問い合わせ
 
 - メール: kiketsu-support@googlegroups.com
 
@@ -63,12 +78,14 @@ sesame TeamChimera Kochikun(以下「開発者」)は、健康記録アプリ「
 
 # Kiketsu Privacy Policy
 
-The developer (sesame TeamChimera Kochikun) does not collect any information through this app. There is no advertising or analytics, the app has no account of its own and there is no developer server.
+The developer (sesame TeamChimera Kochikun) does not collect any information through this app. The app has no account of its own and there is no developer server. It shows ads and offers a subscription through the services described below.
 
 - **Stored data:** blood pressure, pulse, weight, side, mood, condition, memo and settings are stored on your device.
 - **Google Drive backup (optional):** only when you connect Google Drive and save, a backup is sent to the app’s private area (`drive.appdata`) in your own Drive. The app cannot read your other files, and the developer never receives the data. Use and transfer of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements. You can delete the Drive backup and disconnect in the app.
 - **Camera and photos:** used only to read numbers on a monitor, scale or printout, on your device.
 - **Health apps (HealthKit / Health Connect):** only when you turn the link on, the app reads blood pressure, pulse, heart rate, blood oxygen and weight, and writes the blood pressure, pulse and weight you record. The values are used only to show your records and charts, never shared or used for advertising. Use of data from Health Connect follows the Health Connect permissions policy, including the Limited Use requirements.
+- **Ads (version 1.1.0 and later):** the app shows non-personalized banner ads through Google AdMob. To serve and measure ads, prevent fraud and diagnose problems, Google receives your IP address (used to estimate a general location), device identifiers (the advertising ID is not used), device and OS information, ad views and taps, and performance and crash data. Your health records and values read from your health app are never used for or sent with ads. See [how Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites). Where consent is required, a consent screen is shown, and you can change your choice in Settings → Ad privacy settings. With Kiketsu Plus, no ads are shown.
+- **Purchases:** payments are handled by Apple or Google. The developer receives no name, address or card number. You can cancel in the store’s subscription settings.
 - **Files you make:** backups, CSV and PDF files are created only when you ask. They are not encrypted.
 - **Deletion:** use "Delete all data" or delete the app. Saved files and values in your health app remain.
 - **Contact:** kiketsu-support@googlegroups.com
