@@ -39,6 +39,7 @@ iPhone と Android で使えます。日本語と英語に対応しています�
 ## リンク
 
 - [プライバシーポリシー](privacy-policy.html)
+- [読み取りを確認した機器](devices.html)
 - [サポート](support.html)
 
 ---
@@ -84,6 +85,7 @@ You can back up your records and settings to your own Google Drive. It is option
 ## Links
 
 - [Privacy policy](privacy-policy.html)
+- [Devices confirmed to read](devices.html)
 - [Support](support.html)
 
 © 2026 sesame LLC, team chimera

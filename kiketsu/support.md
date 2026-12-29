@@ -5,6 +5,7 @@
 ## 写真が読み取れないとき
 
 - 表示が正面から、明るく、大きく写るように撮り直してください。
+- 読み取りを確認した機器は、[こちらの一覧](devices.html)です。
 - 何度撮っても読めない血圧計・体重計は、下のフォームで写真と正しい値を送ってください。
 
 ## 読み取れない写真を送るフォーム
@@ -55,6 +56,8 @@ Contact us at kiketsu-support@googlegroups.com.
 ## When a photo cannot be read
 
 Take the photo again, facing the display, bright and large. If it still cannot be read, send us the photo and the correct values.
+
+[Devices confirmed to read](devices.html)
 
 **[Photo form](https://forms.gle/VSbpwEna3wQGGecb7)** (requires a Google sign-in)
 
