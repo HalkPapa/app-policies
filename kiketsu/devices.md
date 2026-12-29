@@ -6,7 +6,7 @@
 
 | メーカー | 型番 |
 |---|---|
-| オムロン | HEM-7000、HEM-7120、HEM-7130、M3、ほか各種 |
+| オムロン | HEM-7000、HEM-7120、HEM-7130、M3、R6、ほか各種 |
 | A&D | UA-651、UA-853、UB-511 |
 | シチズン | CHU501、CHUH533 |
 | テルモ | 各種 |
@@ -37,7 +37,7 @@ Devices whose sample photos Kiketsu could read (as of December 29, 2026).
 
 | Maker | Model |
 |---|---|
-| Omron | HEM-7000, HEM-7120, HEM-7130, M3, and others |
+| Omron | HEM-7000, HEM-7120, HEM-7130, M3, R6, and others |
 | A&D | UA-651, UA-853, UB-511 |
 | Citizen | CHU501, CHUH533 |
 | Terumo | Various models |
