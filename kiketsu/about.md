@@ -6,7 +6,7 @@ iPhone と Android で使えます。日本語と英語に対応しています�
 
 ## 記録する
 
-- 血圧計や体重計の表示を撮影して、数字を読み取ります(読み取りは端末の中で行います)
+- 血圧計や体重計(アナログの体重計を含む)の表示を撮影して、数字を読み取ります(読み取りは端末の中で行います)
 - 病院の血圧計の印刷も読み取れます(iPhone)
 - 手入力もできます
 - 右と左を分けて記録できます
@@ -15,7 +15,7 @@ iPhone と Android で使えます。日本語と英語に対応しています�
 ## 振り返る
 
 - カレンダーで日ごとの値を確認
-- 血圧、脈拍、体重、心拍数、血中酸素のグラフ
+- 血圧、脈拍、体重、体温、心拍数、血中酸素のグラフ
 - 基準値と目標の表示
 - 記録を PDF にして印刷、共有
 
@@ -52,7 +52,7 @@ Available for iPhone and Android, in Japanese and English. Free to use, with a b
 
 ## Record
 
-- Photograph a blood pressure monitor or scale and the numbers are read on your device
+- Photograph a blood pressure monitor or scale (including an analog scale) and the numbers are read on your device
 - Printed results from clinic monitors can be read too (iPhone)
 - Or type the values
 - Keep left and right separately
@@ -61,7 +61,7 @@ Available for iPhone and Android, in Japanese and English. Free to use, with a b
 ## Look back
 
 - Daily values on a calendar
-- Charts for blood pressure, pulse, weight, heart rate and blood oxygen
+- Charts for blood pressure, pulse, weight, temperature, heart rate and blood oxygen
 - Reference values and targets
 - Print or share your records as a PDF
 
